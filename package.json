@@ -1,0 +1,26 @@
+{
+  "name": "booking-backend-auth",
+  "version": "1.0.0",
+  "description": "REST API sederhana Express.js dan MySQL untuk materi pertemuan 4.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": [
+    "express",
+    "mysql",
+    "backend",
+    "rest-api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "mysql2": "^3.15.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
